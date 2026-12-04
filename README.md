@@ -89,6 +89,10 @@ npm run dev
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
 
+## Support
+
+Ask questions or share feedback in the [Workbench Explorer Sort Discord community](https://discord.gg/TFtHmsHY8T).
+
 ## License
 
 [MIT](LICENSE) © IvyYang1999
