@@ -86,6 +86,7 @@ const TEXT: Record<
     clearedRule: (folder: string) => string;
     setRule: (folder: string, label: string) => string;
     settingsDesc: string;
+    discordCommunity: string;
     settingsHelp: string;
     configuredRules: string;
     noRules: string;
@@ -108,6 +109,7 @@ const TEXT: Record<
     clearedRule: (folder) => `Cleared sort rule: ${folder}`,
     setRule: (folder, label) => `Sort rule: ${folder} → ${label}`,
     settingsDesc: "Right-click a folder → Sort rules to set how that folder is sorted.",
+    discordCommunity: "Discord community",
     settingsHelp: "Set rules from the File Explorer",
     configuredRules: "Folder rules",
     noRules: "No folder rules yet",
@@ -129,6 +131,7 @@ const TEXT: Record<
     clearedRule: (folder) => `已清除排序规则：${folder}`,
     setRule: (folder, label) => `排序规则：${folder} → ${label}`,
     settingsDesc: "右键文件夹 → 排序规则，可设置该文件夹的排序方式。",
+    discordCommunity: "Discord 社区",
     settingsHelp: "从文件列表设置规则",
     configuredRules: "文件夹规则",
     noRules: "尚无文件夹规则",
@@ -499,6 +502,10 @@ class SortSettingTab extends PluginSettingTab {
     return [
       { name: labels.settingsHelp, desc: labels.settingsDesc },
       { type: "group", heading: labels.configuredRules, items },
+      {
+        name: labels.discordCommunity,
+        action: () => window.open("https://discord.gg/TFtHmsHY8T", "_blank", "noopener"),
+      },
     ];
   }
 }

@@ -2,6 +2,10 @@
 
 All notable changes to Workbench Explorer Sort are documented here.
 
+## 1.0.1
+
+Open the product’s Discord community from the plugin settings.
+
 ## 1.0.0 - 2026-09-21
 
 ### Added
