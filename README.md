@@ -91,7 +91,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
 
 ## Support
 
-Ask questions or share feedback in the [Workbench Explorer Sort Discord community](https://discord.gg/TFtHmsHY8T).
+Ask questions or share feedback in the [Workbench Explorer Sort Discord community](https://discord.gg/TFtHmsHY8T) or [Telegram group](https://t.me/+j7UDYJ7osoA5YWFl).
 
 ## License
 

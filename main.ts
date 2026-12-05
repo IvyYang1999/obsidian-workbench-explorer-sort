@@ -506,6 +506,10 @@ class SortSettingTab extends PluginSettingTab {
         name: labels.discordCommunity,
         action: () => window.open("https://discord.gg/TFtHmsHY8T", "_blank", "noopener"),
       },
+      {
+        name: "Telegram",
+        action: () => window.open("https://t.me/+j7UDYJ7osoA5YWFl", "_blank", "noopener"),
+      },
     ];
   }
 }
